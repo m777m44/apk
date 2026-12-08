@@ -1,0 +1,17 @@
+{
+  "name": "top4top-uploader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "أداة عربية لرفع الصور والملفات على top4top.io والحصول على الروابط المباشرة وأكواد المنتديات",
+  "type": "module",
+  "bin": {
+    "top4top-upload": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "upload": "node cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
